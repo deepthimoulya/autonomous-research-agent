@@ -1,0 +1,57 @@
+================================================================================
+                     UPI Transaction Growth in India – 2025 Report
+================================================================================
+
+Date: Thursday, 02 July 2026
+
+Executive Summary
+-----------------
+Unified Payments Interface (UPI) continued its explosive expansion in 2025, processing a record 228.5 billion transactions and a transaction value of roughly ₹299.74 lakh crore (≈ ₹300 lakh crore). This represents a 33 % year‑on‑year increase in volume and value, cementing UPI’s dominance as the backbone of India’s digital payments ecosystem, which now accounts for about 85 % of all digital payments in the country and nearly half of global fast‑payment activity.
+
+1. Overview of 2025 Performance
+---------------------------------
+- **Total Transactions:** 228.5 billion (up from 172.2 billion in 2024) [1][3][6]
+- **Transaction Value:** ₹299.74 lakh crore (≈ ₹300 lakh crore) [6]
+- **Daily Average Value:** ₹90,446 crore in August [5]
+- **Daily Transaction Volume:** Over 640 million transactions per day [2]
+- **Share of Digital Payments:** ~85 % of India’s digital payments; ~50 % of global fast‑payment volume [2]
+- **Monthly Average:** ~20 billion transactions per month [4]
+
+2. Recent Developments & Trends
+--------------------------------
+- **Person‑to‑Merchant (P2M) Surge:** P2M transactions rose 34 % YoY to 143.82 billion, highlighting the shift toward merchant‑focused payments [3].
+- **Declining Ticket Size:** Average ticket size fell 9 % to ₹1,314, indicating increased use for low‑value, high‑frequency purchases [3].
+- **Bharat BillPay Growth:** 3.05 billion bill‑pay transactions (up 40 % YoY) worth ₹14.84 trillion (93 % YoY) [1].
+- **State‑wise Leadership:** Maharashtra leads UPI adoption, reflecting widespread geographic penetration [5].
+- **Infrastructure Support:** Mobile subscriber base reached 116 crore, with data costs dropping from ₹308/GB (2014) to ₹9.34/GB (2022), enabling mass digital payment adoption [2].
+
+3. Market Impact & Ecosystem Effects
+------------------------------------
+- **Economic Inclusion:** Low‑value transactions empower small merchants and rural users, fostering financial inclusion.
+- **Competitive Landscape:** UPI’s volume surpasses global card networks; it processes more daily transactions than Visa [2].
+- **Innovation Catalyst:** Growth of fintech apps, QR‑code ecosystems, and interoperable payment solutions built on UPI’s open architecture.
+- **Regulatory Backing:** Continued support from the Reserve Bank of India (RBI) and NPCI, with policies encouraging real‑time settlement and security enhancements.
+
+4. Future Outlook (2026‑2028)
+----------------------------
+- **Projected Volume:** Analysts anticipate crossing 300 billion transactions by 2028, driven by deeper merchant onboarding and rural expansion.
+- **Value Growth:** With average ticket size stabilising around ₹1,300‑₹1,500, total value could exceed ₹400 lakh crore by 2028.
+- **International Expansion:** Pilot projects for UPI‑based cross‑border payments are underway, potentially positioning India as a hub for global fast‑payment standards.
+- **Technology Evolution:** Integration of AI‑driven fraud detection, blockchain‑based settlement layers, and 5G‑enabled instant payments expected to sustain growth momentum.
+
+Key Takeaways
+-------------
+1. UPI processed a record 228.5 billion transactions in 2025, a 33 % YoY increase in both volume and value.
+2. Person‑to‑merchant payments grew 34 % YoY, while average ticket size fell to ₹1,314, underscoring a shift to micro‑payments.
+3. UPI now handles over 640 million daily transactions, representing ~85 % of India’s digital payments and nearly half of global fast‑payment activity.
+4. Infrastructure advances (massive mobile subscriber base, cheap data) and supportive policies are key drivers of continued expansion.
+5. By 2028, UPI is projected to surpass 300 billion transactions annually, with total value potentially exceeding ₹400 lakh crore.
+
+Sources
+-------
+1. https://www.thehindubusinessline.com/money-and-banking/upi-processes-2285-billion-transactions-in-2025-reshaping-indias-payments-landscape/article70860946.ece
+2. https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/jul/doc2025720589601.pdf
+3. https://www.fortuneindia.com/personal-finance/banking/upi-clocks-2285-billion-transactions-in-2025-indias-shift-to-micro-payments-economy-accelerates-worldline/131933
+4. https://www.bcg.com/publications/2025/india-upi-the-global-benchmark-for-digital-payments
+5. https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-surge-in-2025-daily-average-value-crosses-rs-90000-crore-in-august-report/articleshow/123358675.cms
+6. https://www.cnbctv18.com/personal-finance/india-digital-payments-cross-228-billion-upi-transactions-in-2025-worldline-ws-el-19881246.htm
